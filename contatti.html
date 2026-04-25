@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatti — MCL Consulting</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=DM+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="toast" id="toast">✓ <span id="toastMsg"></span></div>
+
+    <!-- NAV -->
+    <nav>
+        <a class="logo" href="index.html">MCL<span>.</span></a>
+        <ul>
+            <li><a class="nav-link" href="servizi.html">Servizi</a></li>
+            <li><a class="nav-link" href="soluzioni.html">Soluzioni</a></li>
+            <li><a class="nav-link" href="chi-siamo.html">Chi Siamo</a></li>
+            <li><a class="nav-link" href="contatti.html">Contatti</a></li>
+        </ul>
+        <div>
+            <a class="cta-nav" href="contatti.html">Inizia il Progetto</a>
+        </div>
+    </nav>
+
+    <!-- PAGE CONTENT -->
+    <div class="page-wrap">
+
+        <div class="contact-layout">
+            <div class="contact-left">
+                <div class="section-tag">— Parliamo del tuo Progetto</div>
+                <h1 class="contact-title">INIZIA IL TUO PROGETTO</h1>
+                <p class="contact-desc">Hai un'idea, un progetto in corso o vuoi capire come migliorare la tua
+                    infrastruttura digitale? Siamo qui per ascoltarti. La prima consulenza è sempre gratuita e senza
+                    impegno.</p>
+
+                <div class="contact-detail">
+                    <div class="contact-detail-label">Email</div>
+                    <div class="contact-detail-val"><a
+                            href="mailto:andreaforwork1@gmail.com">andreaforwork1@gmail.com</a></div>
+                </div>
+                <div class="contact-detail">
+                    <div class="contact-detail-label">PEC Aziendale</div>
+                    <div class="contact-detail-val"><a
+                            href="mailto:mcl.consulting@legalmail.it">mcl.consulting@legalmail.it</a></div>
+                </div>
+                <div class="contact-detail">
+                    <div class="contact-detail-label">Sede</div>
+                    <div class="contact-detail-val">Viale Antonio Ciamarra 259<br>00173 Roma (RM)</div>
+                </div>
+                <div class="contact-detail">
+                    <div class="contact-detail-label">Orari di Risposta</div>
+                    <div class="contact-detail-val">Lunedì – Venerdì, 9:00 – 18:00<br><span
+                            style="color:#666;font-size:13px">Risposta garantita entro 24h lavorative</span></div>
+                </div>
+                <div class="contact-detail">
+                    <div class="contact-detail-label">Partita IVA</div>
+                    <div class="contact-detail-val">18265671000</div>
+                </div>
+            </div>
+
+            <div class="contact-right">
+                <div class="section-tag" style="margin-bottom:32px">— Inviaci un Messaggio</div>
+                <div class="form-grid-2">
+                    <div class="form-field">
+                        <label class="form-label">Nome *</label>
+                        <input class="form-input" type="text" placeholder="Mario Rossi" id="fName">
+                    </div>
+                    <div class="form-field">
+                        <label class="form-label">Email *</label>
+                        <input class="form-input" type="email" placeholder="mario@azienda.it" id="fEmail">
+                    </div>
+                </div>
+                <div class="form-field">
+                    <label class="form-label">Azienda</label>
+                    <input class="form-input" type="text" placeholder="Nome Azienda (opzionale)" id="fCompany">
+                </div>
+                <div class="form-field">
+                    <label class="form-label">Servizio di interesse</label>
+                    <input class="form-input" type="text" placeholder="Es: Sviluppo Web, Consulenza IT, AI..."
+                        id="fService">
+                </div>
+                <div class="form-field">
+                    <label class="form-label">Budget Indicativo</label>
+                    <input class="form-input" type="text" placeholder="Es: &lt; 5.000€ · 5-20K · 20-50K · 50K+"
+                        id="fBudget">
+                </div>
+                <div class="form-field">
+                    <label class="form-label">Messaggio *</label>
+                    <textarea class="form-textarea"
+                        placeholder="Descrivi il tuo progetto, le tue esigenze o le sfide che vuoi risolvere..."
+                        id="fMessage"></textarea>
+                </div>
+                <button class="btn-primary"
+                    style="width:100%;padding:18px;font-size:12px;letter-spacing:3px;margin-top:8px"
+                    onclick="sendContact()">Invia Richiesta →</button>
+                <p
+                    style="font-family:'DM Mono',monospace;font-size:9px;letter-spacing:2px;color:var(--mid);text-transform:uppercase;margin-top:16px;text-align:center">
+                    Ti risponderemo entro 24 ore lavorative</p>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a class="logo" href="index.html">MCL<span>.</span></a>
+                    <p class="footer-desc">Software House &amp; Consulenza IT basata a Roma.</p>
+                    <div class="footer-status">
+                        <div class="status-dot"></div><span class="status-label">Sistemi Operativi</span>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Servizi</h4>
+                    <ul>
+                        <li><a href="servizi.html">Sviluppo Software</a></li>
+                        <li><a href="servizi.html">Cybersecurity</a></li>
+                        <li><a href="servizi.html">AI &amp; Automazione</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Azienda</h4>
+                    <ul>
+                        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+                        <li><a href="soluzioni.html">Soluzioni</a></li>
+                        <li><a href="contatti.html">Contatti</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legale</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                        <li><a href="#">P.IVA 18265671000</a></li>
+                        <li><a href="#">REA RM-1773179</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copy">© 2025 MCL Consulting S.R.L.S. — Tutti i diritti riservati</div>
+                <div class="footer-legal"><a href="#">Privacy</a><a href="#">Cookie</a><a href="#">Termini</a></div>
+            </div>
+        </footer>
+
+    </div><!-- /page-wrap -->
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

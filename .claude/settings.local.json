@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//c/Users/andre/Desktop/commerceGlovo/**)",
+      "Read(//c/Users/andre/Desktop/SonoVivo!/**)",
+      "Read(//c/Users/andre/Desktop/Sito WWAi/**)",
+      "Read(//c/Users/andre/Desktop/econsultadvisor/src/**)",
+      "Read(//c/Users/andre/Desktop/Progetti Web/**)",
+      "Read(//c/Users/andre/Desktop/sito parruchiere/app/**)",
+      "Read(//c/Users/andre/Desktop/Bot e AI/**)",
+      "Bash(npm install *)",
+      "Bash(npm audit *)",
+      "Bash(curl -s https://mcl-backend-production.up.railway.app/health)",
+      "Bash(curl -s -X POST https://mcl-backend-production.up.railway.app/contact -H \"Content-Type: application/json\" -d \"{\\\\\"name\\\\\":\\\\\"Test\\\\\",\\\\\"email\\\\\":\\\\\"test@test.com\\\\\",\\\\\"message\\\\\":\\\\\"test\\\\\"}\")",
+      "Bash(curl -s -X POST https://mcl-backend-production.up.railway.app/contact -H \"Content-Type: application/json\" -d \"{\\\\\"name\\\\\":\\\\\"Test\\\\\",\\\\\"email\\\\\":\\\\\"andreaforwork1@gmail.com\\\\\",\\\\\"message\\\\\":\\\\\"Test funzionamento backend\\\\\"}\")",
+      "Bash(npm uninstall *)"
+    ]
+  }
+}

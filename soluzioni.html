@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progetti — MCL Consulting</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,300&family=DM+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+    <div class="toast" id="toast">✓ <span id="toastMsg"></span></div>
+
+    <!-- NAV -->
+    <nav>
+        <a class="logo" href="index.html">MCL<span>.</span></a>
+        <ul>
+            <li><a class="nav-link" href="servizi.html">Servizi</a></li>
+            <li><a class="nav-link" href="soluzioni.html">Soluzioni</a></li>
+            <li><a class="nav-link" href="chi-siamo.html">Chi Siamo</a></li>
+            <li><a class="nav-link" href="contatti.html">Contatti</a></li>
+        </ul>
+        <div>
+            <a class="cta-nav" href="contatti.html">Inizia il Progetto</a>
+        </div>
+    </nav>
+
+    <!-- PAGE CONTENT -->
+    <div class="page-wrap">
+
+        <div class="page-header">
+            <div class="page-header-tag">— Casi Studio Reali</div>
+            <h1 class="page-header-title">PROGETTI</h1>
+            <p class="page-header-sub">Prodotti reali, costruiti da zero. Dall'app mobile con AI coach al gestionale
+                multi-sede, dalla piattaforma delivery ai bot intelligenti.</p>
+        </div>
+
+        <!-- COMPLETATI -->
+        <section class="section">
+            <div class="section-header">
+                <div>
+                    <div class="section-tag">— Casi Studio</div>
+                    <h2 class="section-title">COMPLETATI</h2>
+                </div>
+                <div style="display:flex;align-items:center;gap:8px">
+                    <span
+                        style="width:8px;height:8px;background:var(--green);border-radius:50%;display:inline-block;animation:pulse 2s ease infinite"></span>
+                    <span
+                        style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:2px;color:var(--green);text-transform:uppercase">8
+                        Progetti</span>
+                </div>
+            </div>
+
+            <div class="cs-grid">
+
+                <!-- WaveWise -->
+                <div class="cs-card cs-featured">
+                    <div class="cs-visual cs-wave">
+                        <div class="cs-visual-content">
+                            <div class="cs-vis-icon">🏄</div>
+                            <div class="cs-vis-lines">
+                                <div class="cs-vis-line" style="width:85%;background:rgba(232,255,58,0.6)"></div>
+                                <div class="cs-vis-line" style="width:62%;background:rgba(232,255,58,0.4)"></div>
+                                <div class="cs-vis-line" style="width:74%;background:rgba(232,255,58,0.3)"></div>
+                            </div>
+                        </div>
+                        <span class="cs-badge cs-done">✓ Completato</span>
+                        <span class="cs-badge cs-type" style="left:auto;right:16px">AI · Mobile · Web</span>
+                    </div>
+                    <div class="cs-body">
+                        <div class="cs-num">01 —</div>
+                        <h3 class="cs-name">WaveWise — AI Surf Coach</h3>
+                        <p class="cs-desc">Piattaforma completa (web + app mobile) per l'analisi tecnica del surf
+                            tramite intelligenza artificiale. L'AI "Kai" analizza video, identifica errori su 12
+                            tecniche di surf e fornisce feedback con confidence score. Sistema di autenticazione
+                            completo, knowledge base RAG-style e storico delle analisi per tracciare i progressi.</p>
+                        <div class="cs-features">
+                            <span class="cs-feat">AI Video Analysis</span>
+                            <span class="cs-feat">12 Tecniche Surf</span>
+                            <span class="cs-feat">RAG Knowledge Base</span>
+                            <span class="cs-feat">Confidence Score</span>
+                            <span class="cs-feat">Auth System</span>
+                            <span class="cs-feat">Storico Analisi</span>
+                        </div>
+                        <div class="cs-footer">
+                            <div class="cs-stack">React Native · Node.js · OpenAI · Express · JWT</div>
+                            <a class="solution-btn" href="contatti.html">Simile? →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- IAM -->
+                <div class="cs-card">
+                    <div class="cs-visual cs-ospiti">
+                        <div class="cs-visual-content">
+                            <div class="cs-vis-icon">🏨</div>
+                            <div class="cs-vis-lines">
+                                <div class="cs-vis-line" style="width:90%;background:rgba(100,200,255,0.5)"></div>
+                                <div class="cs-vis-line" style="width:55%;background:rgba(100,200,255,0.3)"></div>
+                            </div>
+                        </div>
+                        <span class="cs-badge cs-done">✓ Completato</span>
+                        <span class="cs-badge cs-type" style="left:auto;right:16px">Gestionale · Full-Stack</span>
+                    </div>
+                    <div class="cs-body">
+                        <div class="cs-num">02 —</div>
+                        <h3 class="cs-name">IAM — Anna &amp; Marco</h3>
+                        <p class="cs-desc">Piattaforma digitale per la gestione degli ospiti di un'associazione
+                            multi-sede. 3 pannelli separati: ospiti con QR code TOTP (si aggiorna ogni 30s), staff per
+                            città (Roma, Milano, Napoli…), admin con dashboard globale. Tessere digitali, scanner QR,
+                            gestione contributi e log accessi.</p>
+                        <div class="cs-features">
+                            <span class="cs-feat">QR Code TOTP</span>
+                            <span class="cs-feat">Multi-Sede</span>
+                            <span class="cs-feat">Admin Dashboard</span>
+                            <span class="cs-feat">Staff Panel</span>
+                            <span class="cs-feat">JWT Auth</span>
+                        </div>
+                        <div class="cs-footer">
+                            <div class="cs-stack">Node.js · Express · SQLite · JWT · bcrypt</div>
+                            <a class="solution-btn" href="contatti.html">Simile? →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- iFRUIT Delivery -->
+                <div class="cs-card">
+                    <div class="cs-visual cs-fruit">
+                        <div class="cs-visual-content">
+                            <div class="cs-vis-icon">🚚</div>
+                            <div class="cs-vis-lines">
+                                <div class="cs-vis-line" style="width:70%;background:rgba(255,100,100,0.5)"></div>
+                                <div class="cs-vis-line" style="width:45%;background:rgba(255,100,100,0.3)"></div>
+                            </div>
+                        </div>
+                        <span class="cs-badge cs-done">✓ Completato</span>
+                        <span class="cs-badge cs-type" style="left:auto;right:16px">Delivery · Web App</span>
+                    </div>
+                    <div class="cs-body">
+                        <div class="cs-num">03 —</div>
+                        <h3 class="cs-name">iFRUIT Delivery</h3>
+                        <p class="cs-desc">App delivery con estetica GTA ispirata, sistema di autenticazione basato su
+                            whitelist, backend Express con SQLite e gestione sessioni. Separazione completa HTML/CSS/JS,
+                            pannello admin CLI per gestione utenti, login animato con effetto "city lights" e
+                            tracciamento ultimo accesso.</p>
+                        <div class="cs-features">
+                            <span class="cs-feat">Auth Whitelist</span>
+                            <span class="cs-feat">Session Management</span>
+                            <span class="cs-feat">Admin CLI</span>
+                            <span class="cs-feat">GTA UI Style</span>
+                        </div>
+                        <div class="cs-footer">
+                            <div class="cs-stack">Express.js · SQLite · bcryptjs · Vanilla JS</div>
+                            <a class="solution-btn" href="contatti.html">Simile? →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TapMe -->
+                <div class="cs-card">
+                    <div class="cs-visual cs-vivo">
+                        <div class="cs-visual-content">
+                            <div class="cs-vis-icon">👆</div>
+                            <div class="cs-vis-lines">
+                                <div class="cs-vis-line" style="width:60%;background:rgba(68,255,136,0.5)"></div>
+                                <div class="cs-vis-line" style="width:40%;background:rgba(68,255,136,0.3)"></div>
+                            </div>
+                        </div>
+                        <span class="cs-badge cs-done">✓ Completato</span>
+                        <span class="cs-badge cs-type" style="left:auto;right:16px">Safety Tech · Web App</span>
+                    </div>
+                    <div class="cs-body">
+                        <div class="cs-num">04 —</div>
+                        <h3 class="cs-name">TapMe!</h3>
+                        <p class="cs-desc">Web app di sicurezza per persone che vivono da sole. Sistema di check-in
+                            regolari: se l'utente non si dà segno di vita entro un intervallo definito, scatta un alert
+                            ai contatti di emergenza. Onboarding semplice, interfaccia minimalista, funzionamento
+                            offline-first.</p>
+                        <div class="cs-features">
+                            <span class="cs-feat">Safety Check-In</span>
+                            <span class="cs-feat">Contatti Emergenza</span>
+                            <span class="cs-feat">Alert System</span>
+                            <span class="cs-feat">Offline-First</span>
+                        </div>
+                        <div class="cs-footer">
+                            <div class="cs-stack">Vanilla JS · Web API · PWA</div>
+                            <a class="solution-btn" href="contatti.html">Simile? →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sito A — "Cliente Riservato · Sito Corporate IT" (visual: MoneyGo style) -->
+                <div class="cs-card">
+                    <div class="cs-visual cs-sitoa">
+                        <!-- SVG browser mockup: dark bg #060606, Plus Jakarta Sans style, orange/gold accent -->
+                        <svg width="100%" height="100%" viewBox="0 0 360 180" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+                            <!-- Browser chrome -->
+                            <rect x="10" y="8" width="340" height="164" rx="6" fill="#060606" stroke="#2a2200"
+                                stroke-width="1" />
+                            <!-- Title bar -->
+                            <rect x="10" y="8" width="340" height="24" rx="6" fill="#0e0c00" />
+                            <rect x="10" y="26" width="340" height="6" fill="#0e0c00" />
+                            <!-- Traffic lights -->
+                            <circle cx="24" cy="20" r="4" fill="#3a2000" opacity="0.7" />
+                            <circle cx="36" cy="20" r="4" fill="#3a2000" opacity="0.7" />
+                            <circle cx="48" cy="20" r="4" fill="#3a2000" opacity="0.7" />
+                            <!-- URL bar -->
+                            <rect x="62" y="14" width="200" height="12" rx="3" fill="#1a1400" />
+                            <text x="162" y="23" fill="#5a4a00" font-family="monospace" font-size="7"
+                                text-anchor="middle">cliente-corporate.it</text>
+                            <!-- Nav bar strip -->
+                            <rect x="10" y="32" width="340" height="18" fill="#0a0800" />
+                            <text x="28" y="44" fill="#b8800a" font-family="sans-serif" font-size="8" font-weight="700"
+                                letter-spacing="2">CORP</text>
+                            <text x="260" y="44" fill="#6a5000" font-family="sans-serif" font-size="7">Servizi</text>
+                            <text x="290" y="44" fill="#6a5000" font-family="sans-serif" font-size="7">Portfolio</text>
+                            <text x="323" y="44" fill="#b8800a" font-family="sans-serif" font-size="7">Contatti</text>
+                            <!-- Hero area -->
+                            <rect x="10" y="50" width="340" height="80" fill="#060606" />
+                            <!-- Decorative lines -->
+                            <line x1="10" y1="60" x2="350" y2="60" stroke="#1a1400" stroke-width="0.5" />
+                            <!-- Hero headline -->
+                            <text x="30" y="78" fill="#c89020" font-family="sans-serif" font-size="10" font-weight="700"
+                                letter-spacing="1">Innovazione.</text>
+                            <text x="30" y="92" fill="#e8a830" font-family="sans-serif" font-size="10" font-weight="700"
+                                letter-spacing="1">Sicurezza.</text>
+                            <text x="30" y="106" fill="#f0c050" font-family="sans-serif" font-size="10"
+                                font-weight="700" letter-spacing="1">Crescita.</text>
+                            <!-- CTA button -->
+                            <rect x="30" y="112" width="80" height="14" rx="2" fill="#c89020" />
+                            <text x="70" y="122" fill="#000" font-family="sans-serif" font-size="7" font-weight="700"
+                                text-anchor="middle">Scopri di più</text>
+                            <!-- Right side graphic -->
+                            <rect x="220" y="56" width="120" height="68" rx="4" fill="#0e0c00" stroke="#2a1e00"
+                                stroke-width="0.5" />
+                            <text x="280" y="82" fill="#c89020" font-family="monospace" font-size="18" font-weight="700"
+                                text-anchor="middle" opacity="0.3">$</text>
+                            <!-- Stats row -->
+                            <rect x="10" y="130" width="340" height="20" fill="#090700" />
+                            <text x="50" y="143" fill="#b8800a" font-family="monospace" font-size="8"
+                                text-anchor="middle">+340%</text>
+                            <text x="50" y="152" fill="#4a3a00" font-family="monospace" font-size="6"
+                                text-anchor="middle">ROI</text>
+                            <text x="130" y="143" fill="#b8800a" font-family="monospace" font-size="8"
+                                text-anchor="middle">24H</text>
+                            <text x="130" y="152" fill="#4a3a00" font-family="monospace" font-size="6"
+                                text-anchor="middle">RISPOSTA</text>
+                            <text x="210" y="143" fill="#b8800a" font-family="monospace" font-size="8"
+                                text-anchor="middle">100+</text>
+                            <text x="210" y="152" fill="#4a3a00" font-family="monospace" font-size="6"
+                                text-anchor="middle">CLIENTI</text>
+                            <text x="300" y="143" fill="#b8800a" font-family="monospace" font-size="8"
+                                text-anchor="middle">360°</text>
+                            <text x="300" y="152" fill="#4a3a00" font-family="monospace" font-size="6"
+                                text-anchor="middle">SERVIZI</text>
+                            <!-- Footer line -->
+                            <rect x="10" y="150" width="340" height="22" fill="#050400" />
+                            <text x="20" y="164" fill="#3a2a00" font-family="monospace" font-size="6">© 2025 Cliente
+                                Riservato — P.IVA XXXXXXXXXX</text>
+                        </svg>
+                        <span class="cs-badge cs-done">✓ Completato</span>
+                        <span class="cs-badge cs-type" style="left:auto;right:16px">Sito Corporate</span>
+                    </div>
+                    <div class="cs-body">
+                        <div class="cs-num">05 —</div>
+                        <h3 class="cs-name">Cliente Riservato · Sito Corporate IT</h3>
+                        <p class="cs-desc">Sito istituzionale multi-pagina per società di consulenza IT. Design premium
+                            con Plus Jakarta Sans, sezioni Portfolio, Servizi e Home. SEO ottimizzato con meta tag
+                            completi, OG tags e descrizioni strutturate. Palette dark con accento oro/arancio.</p>
+                        <div class="cs-features">
+                            <span class="cs-feat">Multi-Pagina</span>
+                            <span class="cs-feat">SEO Ottimizzato</span>
+                            <span class="cs-feat">Design Premium</span>
+                            <span class="cs-feat">Google Fonts</span>
+                        </div>
+                        <div class="cs-footer">
+                            <div class="cs-stack">HTML5 · CSS3 · JavaScript · Google Fonts</div>
+                            <a class="solution-btn" href="contatti.html">Simile? →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sito B — "Cliente Riservato · Sito Corporate Digital" (visual: MarketingGo style) -->
+                <div class="cs-card">
+                    <div class="cs-visual cs-sitob">
+                        <!-- SVG browser mockup: very dark #060608, cyan + purple accents, grid pattern, Syne font style -->
+                        <svg width="100%" height="100%" viewBox="0 0 360 180" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+                            <!-- Browser chrome -->
+                            <rect x="10" y="8" width="340" height="164" rx="6" fill="#060608" stroke="#0a0820"
+                                stroke-width="1" />
+                            <!-- Title bar -->
+                            <rect x="10" y="8" width="340" height="24" rx="6" fill="#0d0b18" />
+                            <rect x="10" y="26" width="340" height="6" fill="#0d0b18" />
+                            <circle cx="24" cy="20" r="4" fill="#1a1630" opacity="0.7" />
+                            <circle cx="36" cy="20" r="4" fill="#1a1630" opacity="0.7" />
+                            <circle cx="48" cy="20" r="4" fill="#1a1630" opacity="0.7" />
+                            <rect x="62" y="14" width="200" height="12" rx="3" fill="#0f0d20" />
+                            <text x="162" y="23" fill="#2a2050" font-family="monospace" font-size="7"
+                                text-anchor="middle">cliente-digital.it</text>
+                            <!-- Grid pattern background -->
+                            <line x1="10" y1="50" x2="350" y2="50" stroke="#0e0c20" stroke-width="0.5" />
+                            <line x1="10" y1="70" x2="350" y2="70" stroke="#0e0c20" stroke-width="0.5" />
+                            <line x1="10" y1="90" x2="350" y2="90" stroke="#0e0c20" stroke-width="0.5" />
+                            <line x1="10" y1="110" x2="350" y2="110" stroke="#0e0c20" stroke-width="0.5" />
+                            <line x1="10" y1="130" x2="350" y2="130" stroke="#0e0c20" stroke-width="0.5" />
+                            <line x1="10" y1="150" x2="350" y2="150" stroke="#0e0c20" stroke-width="0.5" />
+                            <line x1="50" y1="32" x2="50" y2="172" stroke="#0e0c20" stroke-width="0.5" />
+                            <line x1="110" y1="32" x2="110" y2="172" stroke="#0e0c20" stroke-width="0.5" />
+                            <line x1="170" y1="32" x2="170" y2="172" stroke="#0e0c20" stroke-width="0.5" />
+                            <line x1="230" y1="32" x2="230" y2="172" stroke="#0e0c20" stroke-width="0.5" />
+                            <line x1="290" y1="32" x2="290" y2="172" stroke="#0e0c20" stroke-width="0.5" />
+                            <!-- Nav bar -->
+                            <rect x="10" y="32" width="340" height="16" fill="#0a0918" />
+                            <text x="28" y="43" fill="#00e5ff" font-family="sans-serif" font-size="8" font-weight="700"
+                                letter-spacing="2">MKT</text>
+                            <text x="240" y="43" fill="#504080" font-family="sans-serif" font-size="6">Servizi</text>
+                            <text x="275" y="43" fill="#504080" font-family="sans-serif" font-size="6">Portfolio</text>
+                            <text x="315" y="43" fill="#7b2fff" font-family="sans-serif" font-size="6">Contatti</text>
+                            <!-- Glowing elements -->
+                            <ellipse cx="270" cy="100" rx="60" ry="40" fill="#7b2fff" opacity="0.04" />
+                            <ellipse cx="100" cy="120" rx="50" ry="30" fill="#00e5ff" opacity="0.04" />
+                            <!-- Hero headline -->
+                            <text x="28" y="68" fill="#e0e0f0" font-family="sans-serif" font-size="11" font-weight="700"
+                                letter-spacing="1">Sicurezza &amp;</text>
+                            <text x="28" y="82" fill="#00e5ff" font-family="sans-serif" font-size="11" font-weight="700"
+                                letter-spacing="1">Digital Excellence</text>
+                            <text x="28" y="96" fill="#7b2fff" font-family="sans-serif" font-size="8"
+                                letter-spacing="2">CYBERSECURITY · MARKETING DIGITALE</text>
+                            <!-- CTA -->
+                            <rect x="28" y="102" width="90" height="14" rx="2" fill="none" stroke="#00e5ff"
+                                stroke-width="1" />
+                            <text x="73" y="112" fill="#00e5ff" font-family="sans-serif" font-size="7" font-weight="700"
+                                text-anchor="middle">Inizia Ora →</text>
+                            <!-- Right glow circle -->
+                            <circle cx="290" cy="100" r="35" fill="none" stroke="#7b2fff" stroke-width="0.5"
+                                opacity="0.5" />
+                            <circle cx="290" cy="100" r="20" fill="none" stroke="#00e5ff" stroke-width="0.5"
+                                opacity="0.3" />
+                            <!-- Service badges -->
+                            <rect x="28" y="122" width="55" height="12" rx="2" fill="#0e0c22" stroke="#1e1a40"
+                                stroke-width="0.5" />
+                            <text x="55" y="131" fill="#7b2fff" font-family="monospace" font-size="6"
+                                text-anchor="middle">Penetration Test</text>
+                            <rect x="90" y="122" width="55" height="12" rx="2" fill="#0e0c22" stroke="#1e1a40"
+                                stroke-width="0.5" />
+                            <text x="117" y="131" fill="#00e5ff" font-family="monospace" font-size="6"
+                                text-anchor="middle">SEO &amp; Growth</text>
+                            <rect x="152" y="122" width="55" height="12" rx="2" fill="#0e0c22" stroke="#1e1a40"
+                                stroke-width="0.5" />
+                            <text x="179" y="131" fill="#7b2fff" font-family="monospace" font-size="6"
+                                text-anchor="middle">GDPR Compliance</text>
+                            <!-- Footer -->
+                            <rect x="10" y="150" width="340" height="22" fill="#050408" />
+                            <text x="20" y="164" fill="#1e1a30" font-family="monospace" font-size="6">© 2025 Cliente
+                                Riservato — Digital &amp; Security Agency</text>
+                        </svg>
+                        <span class="cs-badge cs-done">✓ Completato</span>
+                        <span class="cs-badge cs-type" style="left:auto;right:16px">Sito Corporate</span>
+                    </div>
+                    <div class="cs-body">
+                        <div class="cs-num">06 —</div>
+                        <h3 class="cs-name">Cliente Riservato · Digital &amp; Security Agency</h3>
+                        <p class="cs-desc">Landing page premium per agenzia di sicurezza informatica e marketing
+                            digitale. Palette dark con accenti ciano e viola, griglia geometrica, font Syne bold,
+                            effetti glow CSS, sezioni dedicate a cybersecurity e servizi di digital marketing.</p>
+                        <div class="cs-features">
+                            <span class="cs-feat">Effetti Glow CSS</span>
+                            <span class="cs-feat">Grid Pattern BG</span>
+                            <span class="cs-feat">Design Premium</span>
+                            <span class="cs-feat">Syne Font</span>
+                        </div>
+                        <div class="cs-footer">
+                            <div class="cs-stack">HTML5 · CSS3 · Vanilla JS · Syne · Google Fonts</div>
+                            <a class="solution-btn" href="contatti.html">Simile? →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sito C — "Cliente Riservato · Landing GSAP/React" (visual: eConsultAdvisor style) -->
+                <div class="cs-card">
+                    <div class="cs-visual cs-sitoc">
+                        <!-- SVG browser mockup: dark bg, GSAP-animated landing, shields/code icons, muted blue/indigo -->
+                        <svg width="100%" height="100%" viewBox="0 0 360 180" fill="none"
+                            xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+                            <!-- Browser chrome -->
+                            <rect x="10" y="8" width="340" height="164" rx="6" fill="#07080f" stroke="#0e1228"
+                                stroke-width="1" />
+                            <rect x="10" y="8" width="340" height="24" rx="6" fill="#0c0e1c" />
+                            <rect x="10" y="26" width="340" height="6" fill="#0c0e1c" />
+                            <circle cx="24" cy="20" r="4" fill="#161830" opacity="0.7" />
+                            <circle cx="36" cy="20" r="4" fill="#161830" opacity="0.7" />
+                            <circle cx="48" cy="20" r="4" fill="#161830" opacity="0.7" />
+                            <rect x="62" y="14" width="200" height="12" rx="3" fill="#10121e" />
+                            <text x="162" y="23" fill="#2a2e50" font-family="monospace" font-size="7"
+                                text-anchor="middle">cliente-consulting.it</text>
+                            <!-- Nav bar pill (morphing style) -->
+                            <rect x="60" y="36" width="240" height="14" rx="7" fill="#10121e" stroke="#1e2240"
+                                stroke-width="0.5" />
+                            <text x="88" y="46" fill="#4a5080" font-family="sans-serif" font-size="6">MCL</text>
+                            <text x="150" y="46" fill="#3a4070" font-family="sans-serif" font-size="6"
+                                text-anchor="middle">Servizi</text>
+                            <text x="195" y="46" fill="#3a4070" font-family="sans-serif" font-size="6"
+                                text-anchor="middle">Progetti</text>
+                            <rect x="255" y="37" width="38" height="12" rx="3" fill="#3d5af1" />
+                            <text x="274" y="46" fill="#fff" font-family="sans-serif" font-size="6"
+                                text-anchor="middle">Contatti</text>
+                            <!-- Hero area -->
+                            <rect x="10" y="50" width="340" height="100" fill="#07080f" />
+                            <!-- Shield icon (left) -->
+                            <path d="M40 70 L40 95 Q40 105 55 110 Q70 105 70 95 L70 70 Z" fill="none" stroke="#3d5af1"
+                                stroke-width="1.5" opacity="0.7" />
+                            <text x="55" y="94" fill="#3d5af1" font-family="sans-serif" font-size="14"
+                                text-anchor="middle" opacity="0.5">🛡</text>
+                            <!-- Hero text -->
+                            <text x="85" y="72" fill="#e8eaf0" font-family="sans-serif" font-size="10"
+                                font-weight="700">Consulenza IT</text>
+                            <text x="85" y="85" fill="#3d5af1" font-family="sans-serif" font-size="10"
+                                font-weight="700">di Precisione.</text>
+                            <text x="85" y="98" fill="#5a6080" font-family="sans-serif" font-size="7">GSAP · Tailwind ·
+                                React · Lucide Icons</text>
+                            <!-- CTA button -->
+                            <rect x="85" y="104" width="80" height="14" rx="2" fill="#3d5af1" />
+                            <text x="125" y="114" fill="#fff" font-family="sans-serif" font-size="7" font-weight="700"
+                                text-anchor="middle">Inizia il Progetto</text>
+                            <!-- Code icon (right) -->
+                            <text x="295" y="95" fill="#3d5af1" font-family="monospace" font-size="22"
+                                text-anchor="middle" opacity="0.2">&lt;/&gt;</text>
+                            <!-- Service icons row -->
+                            <rect x="20" y="152" width="95" height="14" rx="3" fill="#0e101e" stroke="#1e2240"
+                                stroke-width="0.5" />
+                            <text x="67" y="162" fill="#3d5af1" font-family="monospace" font-size="6"
+                                text-anchor="middle">🛡 Cybersecurity</text>
+                            <rect x="122" y="152" width="95" height="14" rx="3" fill="#0e101e" stroke="#1e2240"
+                                stroke-width="0.5" />
+                            <text x="169" y="162" fill="#3d5af1" font-family="monospace" font-size="6"
+                                text-anchor="middle">☁ Cloud &amp; DevOps</text>
+                            <rect x="224" y="152" width="95" height="14" rx="3" fill="#0e101e" stroke="#1e2240"
+                                stroke-width="0.5" />
+                            <text x="271" y="162" fill="#3d5af1" font-family="monospace" font-size="6"
+                                text-anchor="middle">💻 Dev Software</text>
+                        </svg>
+                        <span class="cs-badge cs-done">✓ Completato</span>
+                        <span class="cs-badge cs-type" style="left:auto;right:16px">Landing · React</span>
+                    </div>
+                    <div class="cs-body">
+                        <div class="cs-num">07 —</div>
+                        <h3 class="cs-name">Cliente Riservato · Landing GSAP/React</h3>
+                        <p class="cs-desc">Landing page animata per società di consulenza IT. Navbar morphing con
+                            IntersectionObserver, animazioni GSAP ScrollTrigger, icone Lucide React, design system
+                            Tailwind. Sezioni: hero, servizi (Code, Shield, Cloud), processo, CTA e footer con stato
+                            sistema operativo.</p>
+                        <div class="cs-features">
+                            <span class="cs-feat">GSAP ScrollTrigger</span>
+                            <span class="cs-feat">Navbar Morphing</span>
+                            <span class="cs-feat">Lucide Icons</span>
+                            <span class="cs-feat">Tailwind CSS</span>
+                        </div>
+                        <div class="cs-footer">
+                            <div class="cs-stack">React · GSAP · Tailwind · Lucide · Vite</div>
+                            <a class="solution-btn" href="contatti.html">Simile? →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sito WaveWise -->
+                <div class="cs-card">
+                    <div class="cs-visual cs-wwsite">
+                        <div class="cs-visual-content">
+                            <div class="cs-vis-icon">🌊</div>
+                            <div class="cs-vis-lines">
+                                <div class="cs-vis-line" style="width:88%;background:rgba(0,242,254,0.5)"></div>
+                                <div class="cs-vis-line" style="width:65%;background:rgba(79,172,254,0.4)"></div>
+                            </div>
+                        </div>
+                        <span class="cs-badge cs-done">✓ Completato</span>
+                        <span class="cs-badge cs-type" style="left:auto;right:16px">Marketing · 3D</span>
+                    </div>
+                    <div class="cs-body">
+                        <div class="cs-num">08 —</div>
+                        <h3 class="cs-name">WaveWise — Sito Marketing 3D</h3>
+                        <p class="cs-desc">Sito marketing interattivo per WaveWise con universo 3D, palette ciano/viola
+                            su nero profondo. Pagine complete: Features, Pricing, Privacy, Delete Account. Space Grotesk
+                            + Poppins, animazioni CSS avanzate e design immersivo pensato per la conversione.</p>
+                        <div class="cs-features">
+                            <span class="cs-feat">3D Interactive</span>
+                            <span class="cs-feat">Multi-Pagina</span>
+                            <span class="cs-feat">Pricing Page</span>
+                            <span class="cs-feat">Privacy Page</span>
+                        </div>
+                        <div class="cs-footer">
+                            <div class="cs-stack">HTML5 · CSS3 · JS · Space Grotesk · Poppins</div>
+                            <a class="solution-btn" href="contatti.html">Simile? →</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- IN SVILUPPO -->
+        <section class="section" style="padding-top:0; border-top: 1px solid var(--border)">
+            <div style="padding-top:100px">
+                <div class="section-header">
+                    <div>
+                        <div class="section-tag">— Work In Progress</div>
+                        <h2 class="section-title">IN SVILUPPO</h2>
+                    </div>
+                    <div style="display:flex;align-items:center;gap:8px">
+                        <span
+                            style="width:8px;height:8px;background:var(--accent);border-radius:50%;display:inline-block;animation:pulse 2s ease infinite"></span>
+                        <span
+                            style="font-family:'DM Mono',monospace;font-size:10px;letter-spacing:2px;color:var(--accent);text-transform:uppercase">6
+                            Progetti Attivi</span>
+                    </div>
+                </div>
+                <div class="wip-grid">
+
+                    <div class="wip-card">
+                        <div class="wip-header">
+                            <span class="wip-icon">📱</span>
+                            <span class="wip-status">In Sviluppo</span>
+                        </div>
+                        <div class="wip-name">WaveWise Mobile</div>
+                        <div class="wip-desc">App mobile nativa per WaveWise. Migrazione da web a React Native con Expo,
+                            ottimizzazione UX per smartphone e accesso alla fotocamera per analisi video in-app.</div>
+                        <div class="wip-stack">React Native · Expo · Vite · iOS · Android</div>
+                    </div>
+
+                    <div class="wip-card">
+                        <div class="wip-header">
+                            <span class="wip-icon">🎪</span>
+                            <span class="wip-status">In Sviluppo</span>
+                        </div>
+                        <div class="wip-name">Anna &amp; Marco — Sito Ufficiale</div>
+                        <div class="wip-desc">Sito marketing per l'associazione Anna e Marco. React + Vite, design
+                            coerente con il brand dell'app IAM, sezioni istituzionali e integrazione con la
+                            piattaforma ospiti.</div>
+                        <div class="wip-stack">React · Vite · Tailwind CSS</div>
+                    </div>
+
+                    <div class="wip-card">
+                        <div class="wip-header">
+                            <span class="wip-icon">✂️</span>
+                            <span class="wip-status">In Sviluppo</span>
+                        </div>
+                        <div class="wip-name">Sito Parrucchiere</div>
+                        <div class="wip-desc">Landing page per salone di parrucchiere con prenotazione online, galleria
+                            lavori, presentazione servizi e prezzi. Stack React/Tailwind con design elegante e
+                            mobile-first.</div>
+                        <div class="wip-stack">React · Tailwind CSS · Vite · Lucide React</div>
+                    </div>
+
+                    <div class="wip-card">
+                        <div class="wip-header">
+                            <span class="wip-icon">🤖</span>
+                            <span class="wip-status">POC Attivo</span>
+                        </div>
+                        <div class="wip-name">SanjiBot — Security Tool</div>
+                        <div class="wip-desc">Tool Python per sicurezza: honeypot per rilevamento intrusioni, simulatore
+                            di scenari di scam per testing e analisi dei log di sicurezza. Proof of concept per
+                            cybersecurity proattiva.</div>
+                        <div class="wip-stack">Python · Honeypot · Log Analysis · Security</div>
+                    </div>
+
+                    <div class="wip-card">
+                        <div class="wip-header">
+                            <span class="wip-icon">💈</span>
+                            <span class="wip-status">POC Attivo</span>
+                        </div>
+                        <div class="wip-name">Barbiere Bot</div>
+                        <div class="wip-desc">Bot di prenotazione automatica per barbiere via WhatsApp/Telegram.
+                            Gestione appuntamenti, calendario integrato, reminder automatici, database SQLite degli
+                            utenti.</div>
+                        <div class="wip-stack">Node.js · SQLite · WhatsApp API · Telegram Bot</div>
+                    </div>
+
+                    <div class="wip-card">
+                        <div class="wip-header">
+                            <span class="wip-icon">🪙</span>
+                            <span class="wip-status">In Sviluppo</span>
+                        </div>
+                        <div class="wip-name">NoodleCoin — Meme Coin Landing</div>
+                        <div class="wip-desc">Landing page creativa per un meme coin blockchain. Font Outfit, estetica
+                            fun e moderna, effetti neon, countdown al lancio, sezioni tokenomics, roadmap e community
+                            link. Progetto showcase per campagne crypto di terze parti.</div>
+                        <div class="wip-stack">React · Vite · Tailwind CSS · Outfit Font · Blockchain UI</div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESSO -->
+        <section class="section" style="border-top: 1px solid var(--border)">
+            <div class="section-header">
+                <div>
+                    <div class="section-tag">— Come Lavoriamo</div>
+                    <h2 class="section-title">IL PROCESSO</h2>
+                </div>
+            </div>
+            <div class="process-grid">
+                <div class="process-step">
+                    <div class="process-step-num">01 —</div>
+                    <div class="process-step-title">Discovery</div>
+                    <div class="process-step-desc">Ascoltiamo le tue esigenze, analizziamo il contesto di business e
+                        definiamo obiettivi misurabili. Prima consulenza sempre gratuita.</div>
+                </div>
+                <div class="process-step">
+                    <div class="process-step-num">02 —</div>
+                    <div class="process-step-title">Design &amp; Plan</div>
+                    <div class="process-step-desc">Progettiamo l'architettura della soluzione, definiamo il piano di
+                        sviluppo con sprint e milestone, stimiamo tempi e costi.</div>
+                </div>
+                <div class="process-step">
+                    <div class="process-step-num">03 —</div>
+                    <div class="process-step-title">Build &amp; Test</div>
+                    <div class="process-step-desc">Sviluppo agile con rilasci incrementali. Demo frequenti, testing
+                        continuo e coinvolgimento del cliente ad ogni sprint review.</div>
+                </div>
+                <div class="process-step">
+                    <div class="process-step-num">04 —</div>
+                    <div class="process-step-title">Launch &amp; Support</div>
+                    <div class="process-step-desc">Deploy in produzione, formazione del team, monitoring post-lancio e
+                        supporto tecnico continuativo. Il progetto non finisce al go-live.</div>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a class="logo" href="index.html">MCL<span>.</span></a>
+                    <p class="footer-desc">Software House &amp; Consulenza IT basata a Roma.</p>
+                    <div class="footer-status">
+                        <div class="status-dot"></div><span class="status-label">Sistemi Operativi</span>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Servizi</h4>
+                    <ul>
+                        <li><a href="servizi.html">Sviluppo Software</a></li>
+                        <li><a href="servizi.html">Cybersecurity</a></li>
+                        <li><a href="servizi.html">Consulenza IT</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Azienda</h4>
+                    <ul>
+                        <li><a href="chi-siamo.html">Chi Siamo</a></li>
+                        <li><a href="soluzioni.html">Soluzioni</a></li>
+                        <li><a href="contatti.html">Contatti</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Legale</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">P.IVA 18265671000</a></li>
+                        <li><a href="#">REA RM-1773179</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-copy">© 2025 MCL Consulting S.R.L.S.</div>
+                <div class="footer-legal"><a href="#">Privacy</a><a href="#">Cookie</a><a href="#">Termini</a></div>
+            </div>
+        </footer>
+
+    </div><!-- /page-wrap -->
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
